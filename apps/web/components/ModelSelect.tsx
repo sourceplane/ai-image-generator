@@ -48,7 +48,7 @@ const PROVIDER_ICONS = {
 
 // Each provider's docs (upstream linked the AI SDK's provider pages; Workers
 // AI's models are Cloudflare's).
-const AI_SDK_PROVIDERS = "https://sdk.vercel.ai/providers/ai-sdk-providers/";
+const AI_SDK_PROVIDERS = "https://ai-sdk.dev/providers/ai-sdk-providers/";
 const PROVIDER_LINKS = {
   workersai: "https://developers.cloudflare.com/workers-ai/models/",
   openai: AI_SDK_PROVIDERS + "openai",
