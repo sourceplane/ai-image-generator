@@ -1,6 +1,6 @@
 # ai-image-generator
 
-An AI image generator built on the [AI SDK](https://sdk.vercel.ai): write one
+An AI image generator built on the [AI SDK](https://ai-sdk.dev): write one
 prompt and see what several image models draw from it, side by side, each
 with its time — pick a model per provider, switch between faster and higher
 quality, download or share what you like. A Next.js app on **Cloudflare
