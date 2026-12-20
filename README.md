@@ -1,5 +1,11 @@
 # ai-image-generator
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build ai-image-generator on Orunbase →](https://orunbase.com/baselines/ai-image-generator/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Vercel's [AI SDK Image Generator](https://github.com/vercel-labs/ai-sdk-image-generator)
 — one prompt, and the image each provider's model draws from it, side by
 side, with a model picker per provider, a performance/quality switch and
